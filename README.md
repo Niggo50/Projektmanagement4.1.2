@@ -5,7 +5,11 @@ Group project for **DIS 3.3 Data Integration** and **DIS 4.1.2 Project Managemen
 We combine official accident data with the cycling network of the City of Cologne to find the places where cyclists get hurt most often – and how those places relate to the network the city has planned.
 
 ## Research questions
-<!-- TODO Nick: 2–3 research questions that the dataset below can answer -->
+1. **Where in Cologne do serious bicycle accidents cluster near planned sections of the cycling network?**
+2. **Which city districts have the highest share of serious bicycle accidents, and how did it change from 2019 to 2025?**
+3. **What share of serious bicycle accidents are single-bicycle accidents without a car, and in which districts do they occur?**
+
+Definitions: *serious* = `severity` 1 or 2 (killed or seriously injured). *Single-bicycle accident* = no car, truck, motorcycle, pedestrian or other vehicle involved (all `involves_…` columns `False`); a second bicycle cannot be ruled out, because the data only says that at least one bicycle was involved.
 
 ## Data sources
 
