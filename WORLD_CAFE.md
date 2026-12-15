@@ -13,7 +13,7 @@ Alle Zahlen stammen aus `data/processed/bike_accidents_cologne.csv` und `noteboo
 - **Radverkehrsnetz der Stadt Köln:** kommt nicht als Datei, sondern über eine Abfrage-Schnittstelle (WFS). Es gibt ein grünes, ein gelbes, ein straßenunabhängiges und ein geplantes Netz.
 - **Verbindung:** Beide Quellen nutzen dasselbe Koordinatensystem in Metern. So messen wir für jeden Unfall den Abstand zum nächsten Netzabschnitt.
 
-## 3. Überraschungen beim Cleaning (dein stärkster Teil)
+## 3. Überraschungen beim Cleaning
 
 - 2021 fehlen die führenden Nullen (`5` statt `05`). Ohne Korrektur wäre Köln 2021 einfach verschwunden, und zwar ohne jede Fehlermeldung.
 - Die offiziellen Unfall-IDs von 2021 sind kaputt, weil sie gerundet wurden. Dadurch gehören 866 IDs in Deutschland zu zwei verschiedenen Unfällen. Gefunden hat das erst unser Eindeutigkeits-Check.
