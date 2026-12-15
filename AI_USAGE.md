@@ -16,6 +16,6 @@ Commits made with the agent carry the line `Co-Authored-By: Claude`.
 | README (sources, cleaning steps, data dictionary, limitations, plan) | Claude Code | Draft | Data dictionary compared with the official column description (`DSB_Unfallatlas.pdf`) and the real CSV columns |
 | Research questions | nickfoekel74-tech | nickfoekel74-tech wrote the three research questions in German; Claude Code translated them and added the definitions | Checked that every question can be answered with the dataset columns |
 | Review and own changes to the notebook | nickfoekel74-tech | *open – will be filled in* | |
-| World Café talking points | nickfoekel74-tech | *open – will be filled in* | |
+| World Café talking points ([`WORLD_CAFE.md`](WORLD_CAFE.md)) | nickfoekel74-tech | nickfoekel74-tech wrote the talking points in German; Claude Code added them to the repository | Claude Code recomputed every figure from the CSV and the notebook (counts, shares, median distance, 866 broken IDs, 2,018 accidents in 2025); all match |
 
 Everyone presenting must be able to explain every line – the review step above is where this happens.
