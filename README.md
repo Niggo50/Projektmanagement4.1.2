@@ -80,8 +80,8 @@ Checks that stop the notebook if they fail: unique IDs, no missing values, all c
 | `involves_motorcycle` | bool | – | At least one motorised two-wheeler involved | `IstKrad` |
 | `involves_truck` | bool | – | At least one goods vehicle (> 3.5 t, tractor unit) involved | `IstGkfz` |
 | `involves_other` | bool | – | At least one other vehicle involved, e.g. bus or tram | `IstSonstige` |
-| `x_utm`, `y_utm` | float | metres, EPSG:25832 (ETRS89 / UTM 32N) | Accident location, snapped to the road segment | `LINREFX`, `LINREFY` |
-| `lon`, `lat` | float | decimal degrees, WGS84 | Accident location | `XGCSWGS84`, `YGCSWGS84` |
+| `x_utm`, `y_utm` | float | metres, EPSG:25832 (ETRS89 / UTM 32N), rounded to cm | Accident location, snapped to the road segment | `LINREFX`, `LINREFY` |
+| `lon`, `lat` | float | decimal degrees, WGS84, 7 decimals (≈ 1 cm) | Accident location | `XGCSWGS84`, `YGCSWGS84` |
 | `location_check` | int, nullable | 1 = regular, 2 = extended procedure for bicycle accidents; empty before 2023 | How the location was validated | `PLST` |
 | `dist_green_m` | float | metres | Distance to the nearest section of the green network | derived (network) |
 | `dist_yellow_m` | float | metres | Distance to the nearest section of the yellow network | derived (network) |
