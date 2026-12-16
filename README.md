@@ -13,10 +13,10 @@ Definitions: *serious* = `severity` 1 or 2 (killed or seriously injured). *Singl
 
 ## Data sources
 
-| Source | What | Access | Licence |
-|---|---|---|---|
-| [Unfallatlas](https://www.opengeodata.nrw.de/produkte/transport_verkehr/unfallatlas/) – Statistische Ämter des Bundes und der Länder | Every police-recorded road accident with personal injury, with location, time and type. Used: 2019–2025 ([column description](https://www.opengeodata.nrw.de/produkte/transport_verkehr/unfallatlas/DSB_Unfallatlas.pdf)) | Yearly CSV zips, downloaded by the notebook | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) |
-| [Radverkehrsnetz (Bestand, geplant) – Stadt Köln](https://www.govdata.de/suche/daten/radverkehrsnetz-bestand-geplant-stadt-kolnf5e25) | Cycling network decided by the city council: green network (mixed traffic), yellow network (separated along main roads), independent connections, planned sections | Web Feature Service (WFS), queried by the notebook as GeoJSON | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) |
+| Source | What | Access | Licence | Download-Datum |
+|---|---|---|---|---|
+| [Unfallatlas](https://www.opengeodata.nrw.de/produkte/transport_verkehr/unfallatlas/) – Statistische Ämter des Bundes und der Länder | Every police-recorded road accident with personal injury, with location, time and type. Used: 2019–2025 ([column description](https://www.opengeodata.nrw.de/produkte/transport_verkehr/unfallatlas/DSB_Unfallatlas.pdf)) | Yearly CSV zips, downloaded by the notebook | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 13.05.26 |
+| [Radverkehrsnetz (Bestand, geplant) – Stadt Köln](https://www.govdata.de/suche/daten/radverkehrsnetz-bestand-geplant-stadt-kolnf5e25) | Cycling network decided by the city council: green network (mixed traffic), yellow network (separated along main roads), independent connections, planned sections | Web Feature Service (WFS), queried by the notebook as GeoJSON | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 10.06.26 |
 
 **Attribution:** Accident data: © Statistische Ämter des Bundes und der Länder, Unfallatlas 2019–2025, [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0). The data was filtered, recoded and combined with other data.
 Cycling network: Stadt Köln, [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0).
