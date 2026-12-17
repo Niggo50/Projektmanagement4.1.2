@@ -1,0 +1,13 @@
+# Virtuelle Python-Umgebung (von `uv venv` erzeugt): groß, rechnerspezifisch,
+# jede:r baut sie sich selbst aus requirements.txt
+.venv/
+
+# Automatische Zwischenspeicher von Jupyter – kein eigener Inhalt
+.ipynb_checkpoints/
+
+# Rohdaten (Unfallatlas-ZIPs, ~12 MB pro Jahr): werden im Notebook per Skript
+# heruntergeladen, damit der Datensatz aus den Rohdaten reproduzierbar ist (Lab 7)
+data/raw/
+
+# macOS-Ordnermetadaten – gilt fürs ganze Team, nicht nur für meine globale Einstellung
+.DS_Store
