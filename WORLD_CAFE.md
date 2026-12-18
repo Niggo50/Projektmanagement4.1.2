@@ -1,7 +1,5 @@
 # World Café – Team 1 (Milestone 2, 18.12.2026)
 
-Alle Zahlen stammen aus `data/processed/bike_accidents_cologne.csv` und `notebooks/01_build_dataset.ipynb`.
-
 ## Wer saß wo?
 
 | Member | Round 1 | Round 2 | Round 3 |
@@ -16,13 +14,15 @@ Alle Zahlen stammen aus `data/processed/bike_accidents_cologne.csv` und `noteboo
 
 ## Table A [Stichpunkte](https://th-koeln.sciebo.de/s/gBC9oY636GsdDri)
 
-- **Unfallatlas 2019–2025:** alle Unfälle mit Personenschaden, die die Polizei aufgenommen hat. Daraus filtern wir Köln und Fahrradbeteiligung, das sind 12.891 Unfälle.
-- **Radverkehrsnetz der Stadt Köln:** kommt nicht als Datei, sondern über eine Abfrage-Schnittstelle (WFS). Es gibt ein grünes, ein gelbes, ein straßenunabhängiges und ein geplantes Netz.
-- **Verbindung:** Beide Quellen nutzen dasselbe Koordinatensystem in Metern. So messen wir für jeden Unfall den Abstand zum nächsten Netzabschnitt.
+- **Unfallatlas 2019–2025:** alle Unfälle mit Personenschaden, die die Polizei aufgenommen hat. Daraus filtern wir Köln und Fahrradbeteiligung, das sind 12.891 Unfälle. (Lizenz: dl-de/by-2-0)
+- **Radverkehrsnetz der Stadt Köln:** kommt nicht als Datei, sondern über eine Abfrage-Schnittstelle (WFS). Es gibt ein grünes, ein gelbes, ein straßenunabhängiges und ein geplantes Netz. (Lizenz: dl-de/zero-2-0)
+- Beide Datensätze waren essenziell für unsere Leitfrage
 
 ## Table B [Stichpunkte](https://th-koeln.sciebo.de/s/pr55rPJyKAYdHyJ)
+- Wir haben noch keine Daten gescrapet.
 
 ## Table C [Stichpunkte](https://th-koeln.sciebo.de/s/bnYAqaLjq959Yd6)
+- Geospezifische Daten wir Bundesland oder RegBez sollten entfernt werden, da diese keine Aussagekraft haben.
 
 - 2021 fehlen die führenden Nullen (`5` statt `05`). Ohne Korrektur wäre Köln 2021 einfach verschwunden, und zwar ohne jede Fehlermeldung.
 - Die offiziellen Unfall-IDs von 2021 sind kaputt, weil sie gerundet wurden. Dadurch gehören 866 IDs in Deutschland zu zwei verschiedenen Unfällen. Gefunden hat das erst unser Eindeutigkeits-Check.
