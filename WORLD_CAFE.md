@@ -1,24 +1,37 @@
-# World Café – Stichpunkte (Milestone 2, 18.12.2026)
+# World Café – Team 1 (Milestone 2, 18.12.2026)
 
 Alle Zahlen stammen aus `data/processed/bike_accidents_cologne.csv` und `notebooks/01_build_dataset.ipynb`.
 
-## 1. Frage: Worum geht's?
+## Wer saß wo?
+
+| Member | Round 1 | Round 2 | Round 3 |
+|--------|---------|---------|---------|
+| Nick   | B       | C       | D       |
+| Taner | C | D | E |
+| Karl | D | E | A |
+| Nico | A | B | C |
 
 - **Leitfrage:** Wo sollte Köln zuerst in Radinfrastruktur investieren?
 - **Ansatz:** Wir schauen, wo Radfahrende verunglücken, und vergleichen das mit dem Radnetz, das die Stadt beschlossen hat.
 
-## 2. Quellen und wie sie zusammenkommen
+## Table A [Stichpunkte](https://th-koeln.sciebo.de/s/gBC9oY636GsdDri)
 
 - **Unfallatlas 2019–2025:** alle Unfälle mit Personenschaden, die die Polizei aufgenommen hat. Daraus filtern wir Köln und Fahrradbeteiligung, das sind 12.891 Unfälle.
 - **Radverkehrsnetz der Stadt Köln:** kommt nicht als Datei, sondern über eine Abfrage-Schnittstelle (WFS). Es gibt ein grünes, ein gelbes, ein straßenunabhängiges und ein geplantes Netz.
 - **Verbindung:** Beide Quellen nutzen dasselbe Koordinatensystem in Metern. So messen wir für jeden Unfall den Abstand zum nächsten Netzabschnitt.
 
-## 3. Überraschungen beim Cleaning
+## Table B [Stichpunkte](https://th-koeln.sciebo.de/s/pr55rPJyKAYdHyJ)
+
+## Table C [Stichpunkte](https://th-koeln.sciebo.de/s/bnYAqaLjq959Yd6)
 
 - 2021 fehlen die führenden Nullen (`5` statt `05`). Ohne Korrektur wäre Köln 2021 einfach verschwunden, und zwar ohne jede Fehlermeldung.
 - Die offiziellen Unfall-IDs von 2021 sind kaputt, weil sie gerundet wurden. Dadurch gehören 866 IDs in Deutschland zu zwei verschiedenen Unfällen. Gefunden hat das erst unser Eindeutigkeits-Check.
 - Dateinamen, Spaltennamen, BOM und Dezimalkomma ändern sich je Jahrgang.
 - Als Schutz bricht das Notebook bei Fehlern ab, zum Beispiel wenn 2025 nicht genau die 2.018 Unfälle hat, die wir von Hand gezählt haben.
+
+## Table D [Stichpunkte](https://th-koeln.sciebo.de/s/LketPZor2Z5YyWp)
+
+## Table E [Stichpunkte](https://th-koeln.sciebo.de/s/PGsQAcy64srpxmg)
 
 ## 4. Erste Ergebnisse und was als Nächstes kommt
 
